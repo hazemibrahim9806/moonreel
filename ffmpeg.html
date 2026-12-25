@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FFmpeg in Moonreel</title>
+<meta name="description" content="FFmpeg source code and build script for the version used in Moonreel.">
+<link rel="icon" href="assets/moonreel-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="assets/moonreel-icon.svg" alt="">Moonreel</a>
+<nav><a href="privacy.html">Privacy</a><a href="ffmpeg.html">FFmpeg</a></nav>
+</header>
+<main>
+<h1>FFmpeg in Moonreel</h1>
+<p class="lead">Moonreel uses libraries from the <a href="https://ffmpeg.org">FFmpeg</a> project under the <a href="ffmpeg/COPYING.LGPLv2.1.txt">LGPLv2.1</a> to play MPEG Layer 2 sound.</p>
+<p>We do not own FFmpeg. Its owners are listed at <a href="https://ffmpeg.org">ffmpeg.org</a>.</p>
+<h2>Downloads</h2>
+<ul>
+<li><a href="ffmpeg/ffmpeg-6.0.1-source.tar.gz">FFmpeg 6.0.1 source code</a><br><span class="soft">The exact source we used, without changes (tag n6.0.1, commit <code>c41ff724ede7da657762d61097e26fac296c53bf</code>)</span></li>
+<li><a href="ffmpeg/moonreel-ffmpeg-build.tar.gz">Build script and wrapper code</a><br><span class="soft">How we compiled the libraries, with instructions</span></li>
+<li><a href="ffmpeg/COPYING.LGPLv2.1.txt">License text</a><br><span class="soft">GNU Lesser General Public License, version 2.1</span></li>
+</ul>
+<h2>What is in the app</h2>
+<p>The libraries <code>libavcodec</code>, <code>libavutil</code> and <code>libswresample</code>, built with only the <code>mp2</code> decoder. No GPL or non-free parts of FFmpeg are included.</p>
+<h2>Using your own version</h2>
+<p>The libraries are separate files in the app, so you can replace them with your own build. You may reverse engineer the app to debug such changes. The instructions are in the build script download.</p>
+</main>
+<footer>Moonreel is made by Asia Advertising Agency. <a href="mailto:moonreel.support@gmail.com">moonreel.support@gmail.com</a></footer>
+</body>
+</html>

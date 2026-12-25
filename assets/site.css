@@ -1,0 +1,27 @@
+@font-face { font-family: "Bebas Neue"; src: url("font_bebas_neue.ttf"); font-display: swap; }
+@font-face { font-family: "Outfit"; src: url("font_outfit_regular.ttf"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Outfit"; src: url("font_outfit_semibold.ttf"); font-weight: 600; font-display: swap; }
+:root { --night: #0f0c0a; --line: #3a3128; --champagne: #e6cfa2; --text: #f3ede3; --soft: #b8ab98; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--night); color: var(--text); font: 400 1.0625rem/1.65 "Outfit", system-ui, sans-serif; }
+a { color: var(--champagne); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--champagne); outline-offset: 4px; }
+header, main, footer { width: min(100% - 2.5rem, 42rem); margin-inline: auto; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.5rem; }
+.brand { display: flex; align-items: center; gap: .6rem; font: 400 1.75rem/1 "Bebas Neue", sans-serif; letter-spacing: .03em; color: var(--text); text-decoration: none; }
+.brand img { width: 2.25rem; height: 2.25rem; }
+nav { display: flex; gap: 1.25rem; }
+h1, h2 { font-family: "Bebas Neue", sans-serif; font-weight: 400; line-height: 1.05; text-wrap: balance; }
+h1 { font-size: clamp(2.75rem, 9vw, 4.5rem); margin: 2rem 0 1rem; }
+h2 { font-size: 1.75rem; color: var(--champagne); margin: 2.75rem 0 .5rem; }
+p { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.25rem; margin: 0 0 1rem; }
+li { margin-bottom: .6rem; }
+strong { font-weight: 600; }
+code { font-size: .9em; overflow-wrap: anywhere; }
+.lead { font-size: 1.25rem; line-height: 1.5; }
+.soft { color: var(--soft); }
+.moon { display: block; width: min(60vw, 17rem); margin: 1.5rem 0 0 -1.5rem; }
+.summary { border-block: 1px solid var(--line); padding-block: 1.25rem; margin-block: 1.5rem; }
+.summary p { margin: 0; }
+footer { border-top: 1px solid var(--line); margin-top: 4rem; padding-block: 1.5rem 3rem; color: var(--soft); font-size: .9375rem; }
