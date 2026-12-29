@@ -1,4 +1,4 @@
-Test playlist for Moonreel
+Test playlist for Cranbello
 
 The films are open films by the Blender Foundation and its partners, licensed under
 Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/):
